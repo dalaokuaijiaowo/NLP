@@ -1,0 +1,2 @@
+jieba==0.42.1
+pyinstaller==6.17.0

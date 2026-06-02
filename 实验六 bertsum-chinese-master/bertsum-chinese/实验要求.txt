@@ -1,0 +1,8 @@
+1. 请调试运行preprocess_LAI.py
+2.此数据预处理程序使用了bert-base-chinese模型，请你调研一下，用约100字，说明一下这个模型。
+3.preprocess_LAI.py调用了data_builder_LAI.py中的函数来完成一个json数据文件的处理，在其中有source, oracle_ids = d['src'], d['ids']语句，请你调式跟踪，看看source和oracle的内容，拷屏记录，说明这两个变量中的内容，能在json数据文件中找到对应的内容吗？
+4. torch.save(datasets, save_file)语句形成了训练数据文件，你能从程序中看到存入训练数据文件中数据的具体内容吗？试着跟踪一下，拷贝结果，并对此进行说明？这些数据跟你学到的BERT模型有关的知识能对应上吗？在b_data_dict 的"src"数据中增加了101，102等token，你知道是为什么吗？
+5. 请调试运行train_LAI.py，试着用preprocess_LAI.py得到的训练数据训练一个模型，为了快速得到模型，你可以适当缩短模型保存周期，详见参数说明。考屏记录你的训练过程和训练结果。
+6. args_config.py中配置了30余个参数，尝试着说出10个参数的意义，尽可能说模型和训练相关的参数。
+
+

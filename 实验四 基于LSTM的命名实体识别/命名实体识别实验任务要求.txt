@@ -1,0 +1,6 @@
+名实体识别实验要求
+1. (70%)调试运行toy_version.py和train.py，使两个程序可以正常运行，功能正常，理解train.py的框架，简要描述重要代码模块功能及输入输出。.
+2.(10%)toy_version.py运行时，跟踪程序，首次进入 _get_lstm_features(self, sentence)，发现embeds赋值后是一个维度为：（11，1，5）的tensor;而lstm_feats首次赋值后是一个维度为（11，5）的tensor，拷贝你的跟踪结果并请结合输入的数据和参数和任务，解释之所以是这个维度的原因;
+3.(10%)在toy_version.py中，LSTM的embedding_dim赋值为5， 而在train.py中LSTM的embedding_dim=100，请解释其中的原因;
+4.(10%)解释batch_size,epoh两个参数的作用。
+5. 按时提交报告
